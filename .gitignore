@@ -1,0 +1,8 @@
+.godot/
+__pycache__/
+tracker/.venv/
+tracker/models/
+tools/.pylib/
+source/work/
+# Rekaman demo asli, wajah belum diburamkan: jangan di-commit
+source/demo_original.mp4
